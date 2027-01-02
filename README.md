@@ -1,5 +1,7 @@
 # ICIK Robotics Health Open
 
+![Concept illustration — simulated robotics](assets/health-hero.png)
+
 **Innovate together. Improve lives.**
 
 An Icikonshop Robotics initiative.
@@ -30,8 +32,23 @@ Researchers, clinicians, engineers, universities, associations and students are 
 - [ICIK Robotics Academy Open](https://github.com/Icikonshop/icik-robotics-academy-open)
 - [ICIK Robot Components](https://github.com/Icikonshop/icik-robot-components)
 
-## Safety, status and licensing / Sécurité, statut et licence
+## Draft v0.1.0 / Brouillon
 
-Early-stage public research presentation. No medical device, clinical service, treatment recommendation, regulatory approval or institutional partnership is announced. Human studies and clinical use require applicable ethical, regulatory and professional approvals. No patient data or proprietary implementation belongs in this repository. Licensing remains under review.
+A strict fictional research-proposal metadata checklist for synthetic interface studies. It rejects patient data, human participants, clinical use and approval claims. Valid shape never means ethics, regulatory or clinical approval; no medical advice, clinical measurement or device design is included.
 
-© 2026 Icikonshop SASU. All rights reserved.
+Validation de métadonnées de recherche fictive non clinique uniquement. Aucun dossier patient, soin, étude humaine, approbation réglementaire ou recommandation thérapeutique.
+
+```bash
+python research.py
+python -m unittest discover -s tests -v
+```
+
+10 local tests passed / 10 tests locaux réussis. CI hosted pending; no released version.
+
+## Related / Dépôts associés
+
+- [Community](https://github.com/Icikonshop/icik-robotics-community)
+- [Simulator](https://github.com/Icikonshop/icik-robot-simulator)
+- [Examples](https://github.com/Icikonshop/icik-robot-examples)
+
+Proposed license split: [LICENSING.md](LICENSING.md). Nothing is released or certified; physical and clinical use is outside scope. / Proposition de licences sous réserve de revue ; aucune release ni certification.
